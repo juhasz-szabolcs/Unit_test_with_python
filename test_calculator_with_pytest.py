@@ -25,3 +25,4 @@ def test_subtract():
     assert subtract(-2,-3) == 1
     assert subtract(0,-3) == 3
 
+# python -m pytest test_calculator_with_pytest.py
